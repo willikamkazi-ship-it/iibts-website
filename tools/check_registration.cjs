@@ -25,7 +25,7 @@ function setup() {
     setAttribute(k,v) {attrs[k]=v;}, removeAttribute(k) {delete attrs[k];}};
   const document={documentElement:{lang:'sw'},title:'OBTS',body:{appendChild(){}},createElement:()=>({setAttribute(k,v){this[k]=v;}}),querySelector:()=>null,querySelectorAll:()=>[],getElementById(id) {
     return {registration:form,'registration-prepared':prepared,'registration-continue':link}[id];}};
-  vm.runInNewContext(source,{document,window:{open(url){opened.push(url);return null;}}});
+  vm.runInNewContext(source,{document,window:{location:{href:'https://obts.co.tz'},open(url){opened.push(url);return null;}}});
   return {fields,error,prepared,link,opened,attrs,handlers,select(rows){selected=rows;},
     submit(){handlers.submit({preventDefault(){}});}};
 }
