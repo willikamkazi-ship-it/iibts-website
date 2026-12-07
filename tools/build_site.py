@@ -387,8 +387,7 @@ def library_url(lang):
 
 
 def is_open(page):
-    # The public bookstore is open for WhatsApp orders; payment and delivery are handled manually.
-    return page == "bookstore" or (page in ("library", "portal") and bool(service_origin()))
+    return page in ("library", "portal") and bool(service_origin())
 
 
 def page_label(lang, page):
@@ -429,7 +428,7 @@ def library_sections(lang):
 def services_grid(lang):
     ui, text = UI[lang], SERVICE_TEXT[lang]
     cards = "".join(f'<article class="card"><h3><a href="{p}.html">{e(ui["nav"][p])}</a></h3>'
-                    + ("" if is_open(p) else f'<p><span class="tag wait">{e(ui["not_open"])}</span></p>')
+                    + ("" if is_open(p) or p == "bookstore" else f'<p><span class="tag wait">{e(ui["not_open"])}</span></p>')
                     + f'<p>{e(text["cards"][p])}</p></article>'
                     for p in SERVICES)
     title, intro, _ = INSTITUTIONAL_PAGES[lang]["research"]
@@ -441,7 +440,7 @@ def service_page(lang, page):
     title, intro, html_body = SERVICE_TEXT[lang][page]
     if page == "library":
         html_body = library_sections(lang) + html_body
-    if is_open(page):
+    if is_open(page) or page == "bookstore":
         browse = (f'<p><a class="btn navy" href="{e(library_url(lang))}">{e(OPEN_LIBRARY[lang])}</a></p>'
                   if page == 'library' else '')
         digital_menu = '<section class="note"><h2>Mafunzo na huduma za kidijitali</h2><p>Fungua menyu ya WhatsApp upate maelezo ya Canva, CapCut, mitandao ya kijamii, AI, tovuti na database kabla ya kuchagua.</p><p><a class="btn navy" href="https://wa.me/255704686885?text=AI%20MENYU%20DASHBOARD">Fungua menyu kwenye WhatsApp</a></p></section>' if lang == "sw" and page == "portal" else ""
