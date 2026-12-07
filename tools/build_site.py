@@ -274,21 +274,16 @@ SERVICE_TEXT = {
                   "portal": "Your courses, next lesson, progress, tasks, feedback and purchased books.",
                   "assistant": "Help to understand a lesson, practise an exercise and build your AI course project."},
         "library": ("Library", "Books, study guides and course materials, organised by language, course and module.",
-                    """<h2>What you will find</h2><div class="grid">
+                    """<h2>Featured book</h2><article class="card gold"><h3>Jifunze Kwa Urahisi Biblia — Kitabu cha Mwanzo (Sura ya 1–50)</h3><p>By William Jacob Kazi (William Kazi Commentary). A 237-page, academically reviewed Kiswahili study with biblical cross-references, theological interpretation, preaching and life application.</p><p><strong>Price: TZS 5,000</strong> · Language: Kiswahili</p><p><a class="btn navy" href="bookstore.html">View details and order</a></p></article>
+<h2>What you will find</h2><div class="grid">
 <div class="card"><h3>Free for everyone</h3><p>Published materials that anyone may read.</p></div>
 <div class="card"><h3>Approved lessons</h3><p>Lessons that a lecturer has approved, open to students registered in that course.</p></div>
 <div class="card gold"><h3>Books for sale</h3><p>OBTS books listed in the <a href="bookstore.html">bookstore</a>.</p></div>
 <div class="card"><h3>Lecturer materials</h3><p>Guides for lecturers. They are not shown to the public.</p></div></div>
 <p>Materials that have not yet been approved are never shown in the library.</p>
 <h2>How you will search</h2><ul><li>By title or word.</li><li>By language: English, Kiswahili or French.</li><li>By course and module.</li><li>Each item shows its access: free, registered students, for sale, or lecturers only.</li></ul>"""),
-        "bookstore": ("Bookstore", "How OBTS books will be sold.",
-                      """<div class="note">No book is on sale yet.</div>
-<h2>Before a book is sold</h2><ol class="steps"><li>The book goes through idea, outline, chapters, sources, review, cover and PDF, and is approved.</li>
-<li>The school approves the sample you may read before buying.</li><li>The school approves the price.</li></ol>
-<h2>How you will buy</h2><ol class="steps"><li>Read the book's page: description, sample and approved price.</li>
-<li>Order with your WhatsApp number; you receive an order number and the amount.</li>
-<li>Pay with the payment method announced by OBTS and send the transaction number.</li>
-<li>A member of the finance staff verifies the payment; then the book is sent to you and the delivery is recorded.</li></ol>"""),
+        "bookstore": ("Bookstore", 'An academically reviewed OBTS title, available to order through WhatsApp.',
+                      """<article class="card gold"><h2>Jifunze Kwa Urahisi Biblia — Kitabu cha Mwanzo (Sura ya 1–50)</h2><p><strong>Author:</strong> William Jacob Kazi (William Kazi Commentary)</p><p>A 237-page Kiswahili study of Genesis 1–50, bringing together biblical cross-references, theological interpretation, preaching and practical application.</p><p><strong>Price: TZS 5,000</strong> · <strong>Language:</strong> Kiswahili · <strong>Format:</strong> PDF</p><p><a class="btn navy" href="https://wa.me/255704686885?text=AGIZA%20KITABU%20CHA%20MWANZO">Order on WhatsApp</a></p></article><h2>How to order</h2><ol class="steps"><li>Send the order message on WhatsApp.</li><li>OBTS will confirm the payment instructions and your order.</li><li>After payment is verified, OBTS will send the PDF to you on WhatsApp.</li></ol>"""),
         "portal": ("Student dashboard", "One page for your studies.",
                    """<h2>What it shows</h2><div class="grid">
 <div class="card"><h3>Courses and progress</h3><p>The courses you may open and where you are in each.</p></div>
@@ -311,21 +306,16 @@ SERVICE_TEXT = {
                   "portal": "Kozi zako, somo linalofuata, maendeleo, kazi, mrejesho na vitabu ulivyonunua.",
                   "assistant": "Msaada wa kuelewa somo, kufanya zoezi na kujenga mradi wa kozi ya AI."},
         "library": ("Maktaba", "Vitabu, miongozo na vifaa vya kozi, vimepangwa kwa lugha, kozi na moduli.",
-                    """<h2>Utakachokipata</h2><div class="grid">
+                    """<h2>Kitabu kipya kwenye maktaba</h2><article class="card gold"><h3>Jifunze Kwa Urahisi Biblia — Kitabu cha Mwanzo (Sura ya 1–50)</h3><p>Cha William Jacob Kazi (William Kazi Commentary). Kitabu cha kurasa 237 kilichohakikiwa kitaaluma, chenye marejeo ya Biblia, tafsiri ya kitheolojia, mahubiri na matumizi ya Neno maishani.</p><p><strong>Bei: TZS 5,000</strong> · Lugha: Kiswahili</p><p><a class="btn navy" href="bookstore.html">Soma maelezo na uagize</a></p></article>
+<h2>Utakachokipata</h2><div class="grid">
 <div class="card"><h3>Bure kwa wote</h3><p>Nyenzo zilizochapishwa ambazo kila mtu anaweza kusoma.</p></div>
 <div class="card"><h3>Masomo yaliyoidhinishwa</h3><p>Masomo yaliyoidhinishwa na mhadhiri, kwa wanafunzi waliosajiliwa kwenye kozi husika.</p></div>
 <div class="card gold"><h3>Vitabu vya kuuza</h3><p>Vitabu vya OBTS vilivyo kwenye <a href="bookstore.html">duka la vitabu</a>.</p></div>
 <div class="card"><h3>Vifaa vya wahadhiri</h3><p>Miongozo ya wahadhiri. Haionyeshwi kwa umma.</p></div></div>
 <p>Nyenzo ambazo bado hazijaidhinishwa hazionyeshwi kwenye maktaba kamwe.</p>
 <h2>Utakavyotafuta</h2><ul><li>Kwa kichwa au neno.</li><li>Kwa lugha: Kiingereza, Kiswahili au Kifaransa.</li><li>Kwa kozi na moduli.</li><li>Kila nyenzo inaonyesha hali ya ufikiaji: bure, wanafunzi waliosajiliwa, inauzwa, au wahadhiri tu.</li></ul>"""),
-        "bookstore": ("Duka la vitabu", "Jinsi vitabu vya OBTS vitakavyouzwa.",
-                      """<div class="note">Hakuna kitabu kinachouzwa kwa sasa.</div>
-<h2>Kabla kitabu hakijauzwa</h2><ol class="steps"><li>Kitabu kinapita wazo, outline, sura, vyanzo, ukaguzi, jalada na PDF, kisha kinaidhinishwa.</li>
-<li>Shule inaidhinisha sampuli utakayoweza kusoma kabla ya kununua.</li><li>Shule inapitisha bei.</li></ol>
-<h2>Utakavyonunua</h2><ol class="steps"><li>Soma ukurasa wa kitabu: maelezo, sampuli na bei iliyopitishwa.</li>
-<li>Agiza kwa namba yako ya WhatsApp; unapokea namba ya oda na kiasi.</li>
-<li>Lipa kwa njia ya malipo iliyotangazwa na OBTS na utume namba ya muamala.</li>
-<li>Mfanyakazi wa fedha anathibitisha malipo; kisha kitabu kinatumwa kwako na utoaji unarekodiwa.</li></ol>"""),
+        "bookstore": ("Duka la vitabu", 'Kitabu cha OBTS kilichohakikiwa kitaaluma, sasa kinaagizwa kupitia WhatsApp.',
+                      """<article class="card gold"><h2>Jifunze Kwa Urahisi Biblia — Kitabu cha Mwanzo (Sura ya 1–50)</h2><p><strong>Mwandishi:</strong> William Jacob Kazi (William Kazi Commentary)</p><p>Kitabu cha Kiswahili cha kurasa 237 kinachochambua Mwanzo 1–50 kwa marejeo ya Biblia, tafsiri ya kitheolojia, mahubiri na matumizi ya vitendo.</p><p><strong>Bei: TZS 5,000</strong> · <strong>Lugha:</strong> Kiswahili · <strong>Aina:</strong> PDF</p><p><a class="btn navy" href="https://wa.me/255704686885?text=AGIZA%20KITABU%20CHA%20MWANZO">Agiza kwa WhatsApp</a></p></article><h2>Jinsi ya kuagiza</h2><ol class="steps"><li>Tuma ujumbe wa oda kupitia WhatsApp.</li><li>OBTS itathibitisha maelekezo ya malipo na oda yako.</li><li>Baada ya malipo kuthibitishwa, OBTS itakutumia PDF kupitia WhatsApp.</li></ol>"""),
         "portal": ("Dashboard ya mwanafunzi", "Ukurasa mmoja wa masomo yako.",
                    """<h2>Inachoonyesha</h2><div class="grid">
 <div class="card"><h3>Kozi na maendeleo</h3><p>Kozi unazoweza kufungua na ulipofikia katika kila moja.</p></div>
@@ -348,21 +338,16 @@ SERVICE_TEXT = {
                   "portal": "Vos cours, la prochaine leçon, vos progrès, vos tâches, les retours et vos livres achetés.",
                   "assistant": "De l'aide pour comprendre une leçon, faire un exercice et construire votre projet du cours d'IA."},
         "library": ("Bibliothèque", "Livres, guides d'étude et documents de cours, classés par langue, cours et module.",
-                    """<h2>Ce que vous trouverez</h2><div class="grid">
+                    """<h2>Livre présenté dans la bibliothèque</h2><article class="card gold"><h3>Jifunze Kwa Urahisi Biblia — Kitabu cha Mwanzo (Sura ya 1–50)</h3><p>Par William Jacob Kazi (William Kazi Commentary). Une étude kiswahili de 237 pages, révisée sur le plan académique, avec références bibliques, interprétation théologique, prédication et application pratique.</p><p><strong>Prix : TZS 5 000</strong> · Langue : Kiswahili</p><p><a class="btn navy" href="bookstore.html">Voir les détails et commander</a></p></article>
+<h2>Ce que vous trouverez</h2><div class="grid">
 <div class="card"><h3>Gratuit pour tous</h3><p>Des documents publiés que chacun peut lire.</p></div>
 <div class="card"><h3>Leçons approuvées</h3><p>Des leçons approuvées par un enseignant, ouvertes aux étudiants inscrits au cours.</p></div>
 <div class="card gold"><h3>Livres en vente</h3><p>Les livres d'OBTS présentés dans la <a href="bookstore.html">librairie</a>.</p></div>
 <div class="card"><h3>Documents des enseignants</h3><p>Des guides pour les enseignants, non visibles du public.</p></div></div>
 <p>Les documents qui ne sont pas encore approuvés ne sont jamais affichés dans la bibliothèque.</p>
 <h2>Comment chercher</h2><ul><li>Par titre ou par mot.</li><li>Par langue : anglais, kiswahili ou français.</li><li>Par cours et par module.</li><li>Chaque document indique son accès : gratuit, étudiants inscrits, en vente ou enseignants seulement.</li></ul>"""),
-        "bookstore": ("Librairie", "Comment les livres d'OBTS seront vendus.",
-                      """<div class="note">Aucun livre n'est encore en vente.</div>
-<h2>Avant qu'un livre soit vendu</h2><ol class="steps"><li>Le livre passe par l'idée, le plan, les chapitres, les sources, la révision, la couverture et le PDF, puis il est approuvé.</li>
-<li>L'école approuve l'extrait que vous pourrez lire avant d'acheter.</li><li>L'école approuve le prix.</li></ol>
-<h2>Comment acheter</h2><ol class="steps"><li>Lisez la page du livre : description, extrait et prix approuvé.</li>
-<li>Commandez avec votre numéro WhatsApp ; vous recevez un numéro de commande et le montant.</li>
-<li>Payez par le moyen de paiement annoncé par OBTS et envoyez le numéro de transaction.</li>
-<li>Un membre du service financier vérifie le paiement ; le livre vous est alors envoyé et la livraison est enregistrée.</li></ol>"""),
+        "bookstore": ("Librairie", 'Un livre d’OBTS révisé sur le plan académique, disponible sur commande par WhatsApp.',
+                      """<article class="card gold"><h2>Jifunze Kwa Urahisi Biblia — Kitabu cha Mwanzo (Sura ya 1–50)</h2><p><strong>Auteur :</strong> William Jacob Kazi (William Kazi Commentary)</p><p>Une étude kiswahili de 237 pages sur Genèse 1–50, réunissant références bibliques, interprétation théologique, prédication et application pratique.</p><p><strong>Prix : TZS 5 000</strong> · <strong>Langue :</strong> Kiswahili · <strong>Format :</strong> PDF</p><p><a class="btn navy" href="https://wa.me/255704686885?text=AGIZA%20KITABU%20CHA%20MWANZO">Commander sur WhatsApp</a></p></article><h2>Comment commander</h2><ol class="steps"><li>Envoyez le message de commande sur WhatsApp.</li><li>OBTS confirmera les instructions de paiement et votre commande.</li><li>Après vérification du paiement, OBTS vous enverra le PDF sur WhatsApp.</li></ol>"""),
         "portal": ("Tableau de bord de l'étudiant", "Une seule page pour vos études.",
                    """<h2>Ce qu'il affiche</h2><div class="grid">
 <div class="card"><h3>Cours et progrès</h3><p>Les cours que vous pouvez ouvrir et où vous en êtes dans chacun.</p></div>
@@ -402,7 +387,8 @@ def library_url(lang):
 
 
 def is_open(page):
-    return page in ("library", "portal") and bool(service_origin())
+    # The public bookstore is open for WhatsApp orders; payment and delivery are handled manually.
+    return page == "bookstore" or (page in ("library", "portal") and bool(service_origin()))
 
 
 def page_label(lang, page):
@@ -459,8 +445,10 @@ def service_page(lang, page):
         browse = (f'<p><a class="btn navy" href="{e(library_url(lang))}">{e(OPEN_LIBRARY[lang])}</a></p>'
                   if page == 'library' else '')
         digital_menu = '<section class="note"><h2>Mafunzo na huduma za kidijitali</h2><p>Fungua menyu ya WhatsApp upate maelezo ya Canva, CapCut, mitandao ya kijamii, AI, tovuti na database kabla ya kuchagua.</p><p><a class="btn navy" href="https://wa.me/255704686885?text=AI%20MENYU%20DASHBOARD">Fungua menyu kwenye WhatsApp</a></p></section>' if lang == "sw" and page == "portal" else ""
-        return title, intro, (f'<p class="note">{e(CAMPUS_REQUEST[lang][4])}</p>' + browse
-                              + campus_entry(lang, page) + digital_menu + html_body + f'<p><a class="btn navy" href="{wa_link()}">{e(UI[lang]["ask"])}</a></p>')
+        service_note = f'<p class="note">{e(CAMPUS_REQUEST[lang][4])}</p>' if page in ("library", "portal") else ""
+        entry = campus_entry(lang, page) if page in ("library", "portal") else ""
+        return title, intro, (service_note + browse + entry + digital_menu + html_body
+                              + f'<p><a class="btn navy" href="{wa_link()}">{e(UI[lang]["ask"])}</a></p>')
     status = (f'<div class="note gold"><strong>{e(UI[lang]["not_open"])}.</strong> {e(SERVICE_STATUS[lang].split(". ", 1)[1])}'
               f' <a href="{wa_link()}">{e(UI[lang]["ask"])}</a></div>')
     entry = campus_entry(lang, page) if page in ("portal", "library") else ""
@@ -1300,3 +1288,4 @@ def main():
 
 if __name__ == "__main__":
     sys.exit(main())
+
