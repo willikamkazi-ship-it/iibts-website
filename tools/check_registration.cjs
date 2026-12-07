@@ -23,7 +23,7 @@ function setup() {
     getAttribute(k) {return k==='data-wa'?'255704686885':JSON.stringify({name:'Name',phone:'Phone',place:'Place',
       courses:'Courses',consent:'Consent',language:'Language',message:'Message',intro:'Hello OBTS',missing:'Complete:'});},
     setAttribute(k,v) {attrs[k]=v;}, removeAttribute(k) {delete attrs[k];}};
-  const document={querySelector:()=>null,querySelectorAll:()=>[],getElementById(id) {
+  const document={documentElement:{lang:'sw'},querySelector:()=>null,querySelectorAll:()=>[],getElementById(id) {
     return {registration:form,'registration-prepared':prepared,'registration-continue':link}[id];}};
   vm.runInNewContext(source,{document,window:{open(url){opened.push(url);return null;}}});
   return {fields,error,prepared,link,opened,attrs,handlers,select(rows){selected=rows;},
